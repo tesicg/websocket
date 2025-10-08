@@ -1,0 +1,12 @@
+{
+    "profile": {
+        "name": "Sergey",
+        "role": "Manager",
+        "description": "A manager in the company"
+    },
+    "users": [
+        { "id": 1, "name": "Alice", "status": "online" },
+        { "id": 2, "name": "Bob", "status": "online" },
+        { "id": 3, "name": "Charlie", "status": "online" }
+    ]
+}
